@@ -97,9 +97,9 @@ Running in production today:
 | | |
 |---|---|
 | Jurisdictions | 13, Phoenix metropolitan area |
-| Permit records | 112,963 |
+| Permit records | 113,717 |
 | Contractor records | 59,276 |
-| Classifier rules | 838, in editable text files |
+| Classifier rules | 934, in editable text files |
 | Adapter families | 5 |
 
 **Adapter families built and proven:**
