@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+config.local.php
+data/
+raw/
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
